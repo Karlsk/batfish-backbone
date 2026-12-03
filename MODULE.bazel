@@ -108,7 +108,7 @@ bazel_dep(name = "rules_python", version = "2.3.3")
 # Development tools
 bazel_dep(name = "buildifier_prebuilt", version = "8.5.1.4", dev_dependency = True)
 
-bazel_dep(name = "rules_shell", version = "0.8.0")
+bazel_dep(name = "rules_shell", version = "0.10.0")
 
 # Override rules_android to 0.7.1 for Bazel 9 compatibility (CcInfo removal)
 single_version_override(
